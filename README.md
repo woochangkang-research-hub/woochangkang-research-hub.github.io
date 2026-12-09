@@ -4,7 +4,7 @@ Research sites, US research sites, Claude artifact workspaces and private resear
 
 Public site: https://woochangkang-research-hub.github.io/
 
-This is a standalone static site: `index.html`, `assets/hub.css`, and `.nojekyll`. GitHub Pages publishes from the root of the `main` branch. All assets use relative paths and there are no runtime dependencies or build steps.
+This is a standalone static site: `index.html`, `assets/hub.css`, `assets/hub-tabs.js` (tab switching; without JS every panel stays visible), `assets/hub-status.js` (last-deploy status lines, copied from the US hub), and `.nojekyll`. GitHub Pages publishes from the root of the `main` branch. All assets use relative paths and there is no build step.
 
 Preview locally: `python3 -m http.server 8784` and open http://localhost:8784/ .
 

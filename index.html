@@ -2,229 +2,159 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="description" content="강우창의 연구 데이터 대시보드, 연구 보고서, 발표 자료와 AI 사회과학 실습 코드.">
   <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f141c" media="(prefers-color-scheme: dark)">
   <title>연구 포트폴리오 | Woo Chang Kang</title>
   <link rel="canonical" href="https://woochangkang-research-hub.github.io/">
   <link rel="stylesheet" href="./assets/hub.css">
+  <script>document.documentElement.className = 'js';</script>
 </head>
 <body>
-  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
-  <header class="site-header"><a href="https://woochangkang.github.io/">Woo Chang Kang</a><span>RESEARCH HUB</span></header>
-  <main id="main">
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+<main id="main">
+  <header>
+    <div class="eyebrow"><a href="https://woochangkang.github.io/">WOO CHANG KANG · 강우창</a></div>
     <h1>연구 포트폴리오</h1>
-<div class="research-hub" lang="ko">
-  <p class="hub-eyebrow">RESEARCH PORTFOLIO · WOO CHANG KANG</p>
-  <p class="hub-intro">데이터를 살펴보고, 연구를 읽고, 직접 실행해 보세요.<br>연구 대시보드부터 발표 자료와 실습 코드까지, 다섯 연구 사이트를 모았습니다.<br>미국 연구 사이트와 연구 작업 공간, 연구 저장소도 함께 정리했습니다.</p>
-  <nav class="hub-jump" aria-label="연구 자료 분류">
-    <a href="#data">데이터 탐색 <span>02</span></a>
-    <a href="#research">연구·발표 자료 <span>02</span></a>
-    <a href="#practice">코드·실습 <span>01</span></a>
-    <a href="#us">미국 연구 <span>01</span></a>
-    <a href="#workspace">연구 작업 공간 <span>21</span></a>
-    <a href="#repos">연구 저장소 <span>20</span></a>
+    <p>연구 대시보드와 보고서, 발표 자료, 실습 코드를 모았습니다. 카드를 누르면 사이트로, GitHub 단추를 누르면 공개 저장소로 갑니다.</p>
+  </header>
+
+  <nav class="tabs" aria-label="자료 분류">
+    <a href="#public" data-tab>공개 사이트 <span class="count">6</span></a>
+    <a href="#workspace" data-tab>연구 작업 공간 <span class="count">21</span></a>
+    <a href="#repos" data-tab>연구 저장소 <span class="count">20</span></a>
   </nav>
 
-  <section aria-labelledby="data">
-    <h2 id="data">01 / 데이터 탐색</h2>
-    <div class="hub-grid">
-      <article class="hub-card">
-        <p class="hub-kind">PUBLIC INSTITUTIONS <span class="hub-badge">공개</span></p>
-        <h3><a href="https://woochangkang.github.io/alio-dashboard/">공공기관 공시 대장 <span aria-hidden="true">↗</span></a></h3>
-        <p>ALIO 355개 기관의 공시 자료를 바탕으로 기관 구조, 변수와 기술통계를 탐색합니다.</p>
-        <p class="hub-meta">ALIO · 355개 기관 · 기술통계</p>
-        <a class="hub-repo" href="https://github.com/woochangkang/alio-dashboard" aria-label="공공기관 공시 대장 GitHub 저장소">GitHub 저장소 <span aria-hidden="true">↗</span></a>
-      </article>
-      <article class="hub-card">
-        <p class="hub-kind">LOCAL GOVERNMENT <span class="hub-badge">공개</span></p>
-        <h3><a href="https://woochangkang.github.io/lofin-immigration-dashboard/">이민·다문화 재정 지출 <span aria-hidden="true">↗</span></a></h3>
-        <p>지방정부의 이민·다문화 관련 재정 지출을 살펴보는 데이터 대시보드입니다.</p>
-        <p class="hub-meta">지방재정 · 2016–2025</p>
-        <a class="hub-repo" href="https://github.com/woochangkang/lofin-immigration-dashboard" aria-label="이민·다문화 재정 지출 GitHub 저장소">GitHub 저장소 <span aria-hidden="true">↗</span></a>
-      </article>
+  <section id="public" class="panel" aria-labelledby="public-h">
+    <h2 id="public-h">공개 사이트</h2>
+    <div class="grid">
+      <div class="cardwrap"><a class="card" href="https://woochangkang.github.io/alio-dashboard/"><span class="icon" aria-hidden="true">🏢</span><span class="copy"><span class="tag">데이터 탐색</span><span class="title">공공기관 공시 대장</span><span class="description">ALIO 355개 기관의 공시 자료로 기관 구조, 변수와 기술통계를 탐색합니다.</span><span class="status" data-repo="woochangkang/alio-dashboard">상태 확인 중</span></span></a><span class="links"><a class="repo" href="https://github.com/woochangkang/alio-dashboard" aria-label="공공기관 공시 대장 GitHub 저장소">GitHub 저장소</a></span></div>
+      <div class="cardwrap"><a class="card" href="https://woochangkang.github.io/lofin-immigration-dashboard/"><span class="icon" aria-hidden="true">💰</span><span class="copy"><span class="tag">데이터 탐색</span><span class="title">이민·다문화 재정 지출</span><span class="description">지방정부의 이민·다문화 관련 재정 지출(2016–2025)을 살펴보는 대시보드입니다.</span><span class="status" data-repo="woochangkang/lofin-immigration-dashboard">상태 확인 중</span></span></a><span class="links"><a class="repo" href="https://github.com/woochangkang/lofin-immigration-dashboard" aria-label="이민·다문화 재정 지출 GitHub 저장소">GitHub 저장소</a></span></div>
+      <div class="cardwrap"><a class="card" href="https://woochangkang.github.io/na-gender-report/"><span class="icon" aria-hidden="true">⚖️</span><span class="copy"><span class="tag">연구·발표 자료</span><span class="title">국회 성인지감수성 연구<span class="badge">암호 필요</span></span><span class="description">국회 성인지감수성에 관한 연구 보고서입니다. 사이트에 들어간 뒤 암호를 입력합니다.</span><span class="status" data-repo="woochangkang/na-gender-report">상태 확인 중</span></span></a><span class="links"><a class="repo" href="https://github.com/woochangkang/na-gender-report" aria-label="국회 성인지감수성 연구 GitHub 저장소">GitHub 저장소</a></span></div>
+      <div class="cardwrap"><a class="card" href="https://woochangkang.github.io/presentation/"><span class="icon" aria-hidden="true">🎤</span><span class="copy"><span class="tag">연구·발표 자료</span><span class="title">발표 덱 모음<span class="badge">덱별 암호</span></span><span class="description">학회와 세미나 발표 자료입니다. 덱마다 정해진 암호가 있습니다.</span><span class="status" data-repo="woochangkang/presentation">상태 확인 중</span></span></a><span class="links"><a class="repo" href="https://github.com/woochangkang/presentation" aria-label="발표 덱 모음 GitHub 저장소">GitHub 저장소</a></span></div>
+      <div class="cardwrap"><a class="card" href="https://woochangkang.github.io/ai-socsci-code/"><span class="icon" aria-hidden="true">💻</span><span class="copy"><span class="tag">코드·실습</span><span class="title">AI 사회과학 연구 실습</span><span class="description">AI를 이용한 사회과학 연구를 따라 해 보는 실습 코드와 연습 데이터입니다.</span><span class="status" data-repo="woochangkang/ai-socsci-code">상태 확인 중</span></span></a><span class="links"><a class="repo" href="https://github.com/woochangkang/ai-socsci-code" aria-label="AI 사회과학 연구 실습 GitHub 저장소">GitHub 저장소</a></span></div>
+      <div class="cardwrap"><a class="card" href="https://us-elections-2026.github.io/hub.html"><span class="icon" aria-hidden="true">🗳️</span><span class="copy"><span class="tag">미국 연구</span><span class="title">미국 선거·의회 연구</span><span class="description">2026 중간선거, 미국과 한국, 미국 의회, 2028 대선 사이트를 모은 허브입니다.</span></span></a></div>
     </div>
   </section>
 
-  <section aria-labelledby="research">
-    <h2 id="research">02 / 연구·발표 자료</h2>
-    <div class="hub-grid">
-      <article class="hub-card">
-        <p class="hub-kind">RESEARCH REPORT <span class="hub-badge hub-restricted">암호 필요</span></p>
-        <h3><a href="https://woochangkang.github.io/na-gender-report/">국회 성인지감수성 연구 <span aria-hidden="true">↗</span></a></h3>
-        <p>국회 성인지감수성에 관한 연구 보고서입니다. 사이트 접속 후 암호가 필요합니다.</p>
-        <p class="hub-meta">국회 · 젠더 · 연구 보고서</p>
-        <a class="hub-repo" href="https://github.com/woochangkang/na-gender-report" aria-label="국회 성인지감수성 연구 GitHub 저장소">GitHub 저장소 <span aria-hidden="true">↗</span></a>
-      </article>
-      <article class="hub-card">
-        <p class="hub-kind">PRESENTATIONS <span class="hub-badge hub-restricted">덱별 암호</span></p>
-        <h3><a href="https://woochangkang.github.io/presentation/">발표 덱 모음 <span aria-hidden="true">↗</span></a></h3>
-        <p>학회·세미나 발표 자료를 모았습니다. 각 발표 덱을 열 때 해당 암호가 필요합니다.</p>
-        <p class="hub-meta">학회 · 세미나 · 발표 자료</p>
-        <a class="hub-repo" href="https://github.com/woochangkang/presentation" aria-label="발표 덱 모음 GitHub 저장소">GitHub 저장소 <span aria-hidden="true">↗</span></a>
-      </article>
+  <section id="workspace" class="panel" aria-labelledby="workspace-h">
+    <h2 id="workspace-h">연구 작업 공간</h2>
+    <p class="panel-note">claude.ai 아티팩트입니다. 링크는 강우창 계정으로 로그인했을 때만 열립니다.</p>
+    <div class="groups">
+      <div class="group">
+        <h3>이민 조례 <span class="count">9개</span></h3>
+        <ul>
+          <li><a href="https://claude.ai/artifact/3j4cFi8VAU9ugcgKcrDfSK">이민 조례 정량분석</a></li>
+          <li><a href="https://claude.ai/artifact/TnsGVk4ydSxRVWMYutc29F">이민 조례 정량분석 v2</a></li>
+          <li><a href="https://claude.ai/artifact/KhHqFbRAQej6ynwvgyck49">논문 구조 초안</a></li>
+          <li><a href="https://claude.ai/artifact/QHC9ZGZBvbuUEMQYpi2BNK">이민 조례 세미나</a></li>
+          <li><a href="https://claude.ai/artifact/Mr3uDeUP4vCjppPvwaFMqG">세미나 15분</a></li>
+          <li><a href="https://claude.ai/artifact/YQXxvJpS1Spw74QA1NzrHg">이민·다문화 분류 따라가기</a></li>
+          <li><a href="https://claude.ai/artifact/3kZTEoixUo2TUUMgZFrjyq">조례 판본 변화 탐색기</a></li>
+          <li><a href="https://claude.ai/artifact/HtzHowzVBTuDGdPTwFEQ3T">조례 점수 측정 전략</a></li>
+          <li><a href="https://claude.ai/artifact/1DbpM1uX6PASmg34edkq5h">과거판 재측정 과정</a></li>
+        </ul>
+      </div>
+      <div class="group">
+        <h3>이민·다문화 지방재정 <span class="count">2개</span></h3>
+        <ul>
+          <li><a href="https://claude.ai/artifact/DU7Ymyxm2sQNQoh98uv3i8">전체 요약</a></li>
+          <li><a href="https://claude.ai/artifact/UNmK2kuyuhpUYEtYTu6SWL">지방세출 우선순위 패널 자문</a></li>
+        </ul>
+      </div>
+      <div class="group">
+        <h3>국회 <span class="count">3개</span></h3>
+        <ul>
+          <li><a href="https://claude.ai/artifact/25p8hFXsBnxRtLNmzX99XG">국회 회의록 수집 현황</a></li>
+          <li><a href="https://claude.ai/artifact/CaDr25Z9yEVo7VfT36cZPv">국회 자료 인벤토리</a></li>
+          <li><a href="https://claude.ai/artifact/8H8J9hsDyuzSE92aMhJohv">Korea_NA_Morality 대시보드</a></li>
+        </ul>
+      </div>
+      <div class="group">
+        <h3>공약 코딩 <span class="count">2개</span></h3>
+        <ul>
+          <li><a href="https://claude.ai/artifact/J3Dmtr7PPx5ag9MYJBt9SS">공약 분할 코딩 지침</a></li>
+          <li><a href="https://claude.ai/artifact/5MDM5vHdv8N6BtG6Zy8ZSR">STE판</a></li>
+        </ul>
+      </div>
+      <div class="group">
+        <h3>설문 <span class="count">2개</span></h3>
+        <ul>
+          <li><a href="https://claude.ai/artifact/Shmsxxoq3nm6KQcC8v6ZFu">델파이 1차 설문 검토판</a></li>
+          <li><a href="https://claude.ai/artifact/Pr4HJRuksbouc8yTT5oY2P">2차 질문지 검토</a></li>
+        </ul>
+      </div>
+      <div class="group">
+        <h3>기타 연구 <span class="count">2개</span></h3>
+        <ul>
+          <li><a href="https://claude.ai/artifact/BH45A9drtavrN2aviYG4EA">DemFighters 자료 현황</a></li>
+          <li><a href="https://claude.ai/artifact/5TG75DqztNGkyziqwwDiTd">공공기관 공시 대장</a></li>
+        </ul>
+      </div>
+      <div class="group">
+        <h3>대외·정책 <span class="count">1개</span></h3>
+        <ul>
+          <li><a href="https://claude.ai/artifact/4TwX4UdhArCGSEU5HZNUYb">통합 회의 마스터 설계안</a></li>
+        </ul>
+      </div>
     </div>
   </section>
 
-  <section aria-labelledby="practice">
-    <h2 id="practice">03 / 코드·실습</h2>
-    <div class="hub-grid">
-      <article class="hub-card">
-        <p class="hub-kind">AI &amp; SOCIAL SCIENCE <span class="hub-badge">공개</span></p>
-        <h3><a href="https://woochangkang.github.io/ai-socsci-code/">AI 사회과학 연구 실습 <span aria-hidden="true">↗</span></a></h3>
-        <p>AI를 이용한 사회과학 연구를 직접 따라 해 볼 수 있는 실습 코드와 연습 데이터입니다.</p>
-        <p class="hub-meta">AI · 사회과학 · 코드와 데이터</p>
-        <a class="hub-repo" href="https://github.com/woochangkang/ai-socsci-code" aria-label="AI 사회과학 연구 실습 GitHub 저장소">GitHub 저장소 <span aria-hidden="true">↗</span></a>
-      </article>
-    </div>
-  </section>
-  <section aria-labelledby="us">
-    <h2 id="us">04 / 미국 연구</h2>
-    <div class="hub-grid">
-      <article class="hub-card">
-        <p class="hub-kind">US POLITICS HUB <span class="hub-badge">공개</span></p>
-        <h3><a href="https://us-elections-2026.github.io/hub.html">미국 선거·의회 연구 <span aria-hidden="true">↗</span></a></h3>
-        <p>미국 정치와 선거 연구 허브. 2026 중간선거, 미국과 한국, 미국 의회, 2028 대선을 다루는 사이트와 공개 저장소 바로가기</p>
-        <p class="hub-meta">미국연구봇_스튜디오 관리</p>
-      </article>
-    </div>
-  </section>
-
-  <section aria-labelledby="workspace">
-    <h2 id="workspace">05 / 연구 작업 공간</h2>
-    <p class="hub-section-note">claude.ai 아티팩트입니다. 강우창 계정으로 로그인했을 때만 열리고, 다른 방문자에게는 제목만 보입니다.</p>
-    <div class="hub-grid">
-      <article class="hub-card">
-        <p class="hub-kind">IMMIGRATION ORDINANCES <span class="hub-badge hub-restricted">소유자 로그인 필요</span></p>
-        <h3>이민 조례</h3>
-        <ul class="hub-list">
-          <li><a href="https://claude.ai/artifact/3j4cFi8VAU9ugcgKcrDfSK">이민 조례 정량분석 <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://claude.ai/artifact/TnsGVk4ydSxRVWMYutc29F">이민 조례 정량분석 v2 <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://claude.ai/artifact/KhHqFbRAQej6ynwvgyck49">논문 구조 초안 <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://claude.ai/artifact/QHC9ZGZBvbuUEMQYpi2BNK">이민 조례 세미나 <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://claude.ai/artifact/Mr3uDeUP4vCjppPvwaFMqG">세미나 15분 <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://claude.ai/artifact/YQXxvJpS1Spw74QA1NzrHg">이민·다문화 분류 따라가기 <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://claude.ai/artifact/3kZTEoixUo2TUUMgZFrjyq">조례 판본 변화 탐색기 <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://claude.ai/artifact/HtzHowzVBTuDGdPTwFEQ3T">조례 점수 측정 전략 <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://claude.ai/artifact/1DbpM1uX6PASmg34edkq5h">과거판 재측정 과정 <span aria-hidden="true">↗</span></a></li>
+  <section id="repos" class="panel" aria-labelledby="repos-h">
+    <h2 id="repos-h">연구 저장소</h2>
+    <p class="panel-note">GitHub 비공개 저장소입니다. 링크는 강우창 계정으로 로그인했을 때만 열립니다.</p>
+    <div class="groups">
+      <div class="group">
+        <h3>한국 국회 <span class="count">6개</span></h3>
+        <ul>
+          <li><a href="https://github.com/woochangkang/Korea_National_Assembly">Korea_National_Assembly</a><small>한국 국회 데이터 계층: rollcall·의원·법안·공동발의·이념점수·MONA_CD 정제. KP/Democracy 등 분석 프로젝트의 입력 자료</small></li>
+          <li><a href="https://github.com/woochangkang/Korea_NA_Democracy">Korea_NA_Democracy</a></li>
+          <li><a href="https://github.com/woochangkang/Korea_NA_Gender">Korea_NA_Gender</a><small>Korean National Assembly gender sensitivity research (3-paper project)</small></li>
+          <li><a href="https://github.com/woochangkang/Korea_NA_Polarization">Korea_NA_Polarization</a><small>한국 국회 의회 양극화 분석 (16~22대): W-NOMINATE 1D Common Space 기반 측정·분해·충원·적응</small></li>
+          <li><a href="https://github.com/woochangkang/Korea_NA_Religion">Korea_NA_Religion</a></li>
+          <li><a href="https://github.com/woochangkang/youth_representation">youth_representation</a></li>
         </ul>
-        <p class="hub-meta">claude.ai 아티팩트 9개</p>
-      </article>
-      <article class="hub-card">
-        <p class="hub-kind">LOCAL FINANCE <span class="hub-badge hub-restricted">소유자 로그인 필요</span></p>
-        <h3>이민·다문화 지방재정</h3>
-        <ul class="hub-list">
-          <li><a href="https://claude.ai/artifact/DU7Ymyxm2sQNQoh98uv3i8">전체 요약 <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://claude.ai/artifact/UNmK2kuyuhpUYEtYTu6SWL">지방세출 우선순위 패널 자문 <span aria-hidden="true">↗</span></a></li>
+      </div>
+      <div class="group">
+        <h3>선거·정치심리 <span class="count">6개</span></h3>
+        <ul>
+          <li><a href="https://github.com/woochangkang/Korea_Panel_Survey2026">Korea_Panel_Survey2026</a></li>
+          <li><a href="https://github.com/woochangkang/Kang_Park_NationalEconomy">Kang_Park_NationalEconomy</a></li>
+          <li><a href="https://github.com/woochangkang/gender-typicality">gender-typicality</a><small>Gender Typicality and Electoral Politics in South Korea</small></li>
+          <li><a href="https://github.com/woochangkang/baby-face">baby-face</a></li>
+          <li><a href="https://github.com/woochangkang/correcting-misperception">correcting-misperception</a></li>
+          <li><a href="https://github.com/woochangkang/polpsych-2026">polpsych-2026</a></li>
         </ul>
-        <p class="hub-meta">claude.ai 아티팩트 2개</p>
-      </article>
-      <article class="hub-card">
-        <p class="hub-kind">NATIONAL ASSEMBLY <span class="hub-badge hub-restricted">소유자 로그인 필요</span></p>
-        <h3>국회</h3>
-        <ul class="hub-list">
-          <li><a href="https://claude.ai/artifact/25p8hFXsBnxRtLNmzX99XG">국회 회의록 수집 현황 <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://claude.ai/artifact/CaDr25Z9yEVo7VfT36cZPv">국회 자료 인벤토리 <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://claude.ai/artifact/8H8J9hsDyuzSE92aMhJohv">Korea_NA_Morality 대시보드 <span aria-hidden="true">↗</span></a></li>
+      </div>
+      <div class="group">
+        <h3>AI·방법론 <span class="count">7개</span></h3>
+        <ul>
+          <li><a href="https://github.com/woochangkang/ai-visual">ai-visual</a><small>AI vision-language models (Claude, GPT-4o) evaluating Korean candidate faces vs human ratings</small></li>
+          <li><a href="https://github.com/woochangkang/ai_company">ai_company</a></li>
+          <li><a href="https://github.com/woochangkang/ai-socsci-book">ai-socsci-book</a><small>AI를 이용한 사회과학 연구 — Quarto book 원고 저장소</small></li>
+          <li><a href="https://github.com/woochangkang/my-thesis">my-thesis</a><small>『AI를 이용한 사회과학 연구』 1장 예제 저장소</small></li>
+          <li><a href="https://github.com/woochangkang/reproducibility-practice">reproducibility-practice</a><small>『AI를 이용한 사회과학 연구』 1.5.3 실습 저장소</small></li>
+          <li><a href="https://github.com/woochangkang/research-practices">research-practices</a><small>프로젝트 무관 연구 관행 레퍼런스 (research practices + 3층 지식 시스템)</small></li>
+          <li><a href="https://github.com/woochangkang/survey-item-bank">survey-item-bank</a></li>
         </ul>
-        <p class="hub-meta">claude.ai 아티팩트 3개</p>
-      </article>
-      <article class="hub-card">
-        <p class="hub-kind">PLEDGE CODING <span class="hub-badge hub-restricted">소유자 로그인 필요</span></p>
-        <h3>공약 코딩</h3>
-        <ul class="hub-list">
-          <li><a href="https://claude.ai/artifact/J3Dmtr7PPx5ag9MYJBt9SS">공약 분할 코딩 지침 <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://claude.ai/artifact/5MDM5vHdv8N6BtG6Zy8ZSR">STE판 <span aria-hidden="true">↗</span></a></li>
+      </div>
+      <div class="group">
+        <h3>과제·보고서 <span class="count">1개</span></h3>
+        <ul>
+          <li><a href="https://github.com/woochangkang/nrf-research-atlas">nrf-research-atlas</a><small>NRF 인문사회사업 2027 공동지원 준비용 내부 대시보드 (고려대 정외과)</small></li>
         </ul>
-        <p class="hub-meta">claude.ai 아티팩트 2개</p>
-      </article>
-      <article class="hub-card">
-        <p class="hub-kind">SURVEYS <span class="hub-badge hub-restricted">소유자 로그인 필요</span></p>
-        <h3>설문</h3>
-        <ul class="hub-list">
-          <li><a href="https://claude.ai/artifact/Shmsxxoq3nm6KQcC8v6ZFu">델파이 1차 설문 검토판 <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://claude.ai/artifact/Pr4HJRuksbouc8yTT5oY2P">2차 질문지 검토 <span aria-hidden="true">↗</span></a></li>
-        </ul>
-        <p class="hub-meta">claude.ai 아티팩트 2개</p>
-      </article>
-      <article class="hub-card">
-        <p class="hub-kind">OTHER RESEARCH <span class="hub-badge hub-restricted">소유자 로그인 필요</span></p>
-        <h3>기타 연구</h3>
-        <ul class="hub-list">
-          <li><a href="https://claude.ai/artifact/BH45A9drtavrN2aviYG4EA">DemFighters 자료 현황 <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://claude.ai/artifact/5TG75DqztNGkyziqwwDiTd">공공기관 공시 대장 <span aria-hidden="true">↗</span></a></li>
-        </ul>
-        <p class="hub-meta">claude.ai 아티팩트 2개</p>
-      </article>
-      <article class="hub-card">
-        <p class="hub-kind">OUTREACH &amp; POLICY <span class="hub-badge hub-restricted">소유자 로그인 필요</span></p>
-        <h3>대외·정책</h3>
-        <ul class="hub-list">
-          <li><a href="https://claude.ai/artifact/4TwX4UdhArCGSEU5HZNUYb">통합 회의 마스터 설계안 <span aria-hidden="true">↗</span></a></li>
-        </ul>
-        <p class="hub-meta">claude.ai 아티팩트 1개</p>
-      </article>
+      </div>
     </div>
   </section>
 
-  <section aria-labelledby="repos">
-    <h2 id="repos">06 / 연구 저장소</h2>
-    <p class="hub-section-note">GitHub 비공개 저장소입니다. 강우창 계정으로 로그인했을 때만 열리고, 다른 방문자에게는 제목만 보입니다.</p>
-    <div class="hub-grid">
-      <article class="hub-card">
-        <p class="hub-kind">KOREAN NATIONAL ASSEMBLY <span class="hub-badge hub-restricted">소유자 로그인 필요</span></p>
-        <h3>한국 국회</h3>
-        <ul class="hub-list">
-          <li><a href="https://github.com/woochangkang/Korea_National_Assembly">Korea_National_Assembly <span aria-hidden="true">↗</span></a><small>한국 국회 데이터 계층: rollcall·의원·법안·공동발의·이념점수·MONA_CD 정제. KP/Democracy 등 분석 프로젝트의 입력 자료</small></li>
-          <li><a href="https://github.com/woochangkang/Korea_NA_Democracy">Korea_NA_Democracy <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/woochangkang/Korea_NA_Gender">Korea_NA_Gender <span aria-hidden="true">↗</span></a><small>Korean National Assembly gender sensitivity research (3-paper project)</small></li>
-          <li><a href="https://github.com/woochangkang/Korea_NA_Polarization">Korea_NA_Polarization <span aria-hidden="true">↗</span></a><small>한국 국회 의회 양극화 분석 (16~22대): W-NOMINATE 1D Common Space 기반 측정·분해·충원·적응</small></li>
-          <li><a href="https://github.com/woochangkang/Korea_NA_Religion">Korea_NA_Religion <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/woochangkang/youth_representation">youth_representation <span aria-hidden="true">↗</span></a></li>
-        </ul>
-        <p class="hub-meta">GitHub 비공개 저장소 6개</p>
-      </article>
-      <article class="hub-card">
-        <p class="hub-kind">ELECTIONS &amp; POLITICAL PSYCHOLOGY <span class="hub-badge hub-restricted">소유자 로그인 필요</span></p>
-        <h3>선거·정치심리</h3>
-        <ul class="hub-list">
-          <li><a href="https://github.com/woochangkang/Korea_Panel_Survey2026">Korea_Panel_Survey2026 <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/woochangkang/Kang_Park_NationalEconomy">Kang_Park_NationalEconomy <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/woochangkang/gender-typicality">gender-typicality <span aria-hidden="true">↗</span></a><small>Gender Typicality and Electoral Politics in South Korea</small></li>
-          <li><a href="https://github.com/woochangkang/baby-face">baby-face <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/woochangkang/correcting-misperception">correcting-misperception <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/woochangkang/polpsych-2026">polpsych-2026 <span aria-hidden="true">↗</span></a></li>
-        </ul>
-        <p class="hub-meta">GitHub 비공개 저장소 6개</p>
-      </article>
-      <article class="hub-card">
-        <p class="hub-kind">AI &amp; METHODS <span class="hub-badge hub-restricted">소유자 로그인 필요</span></p>
-        <h3>AI·방법론</h3>
-        <ul class="hub-list">
-          <li><a href="https://github.com/woochangkang/ai-visual">ai-visual <span aria-hidden="true">↗</span></a><small>AI vision-language models (Claude, GPT-4o) evaluating Korean candidate faces vs human ratings</small></li>
-          <li><a href="https://github.com/woochangkang/ai_company">ai_company <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/woochangkang/ai-socsci-book">ai-socsci-book <span aria-hidden="true">↗</span></a><small>AI를 이용한 사회과학 연구 — Quarto book 원고 저장소</small></li>
-          <li><a href="https://github.com/woochangkang/my-thesis">my-thesis <span aria-hidden="true">↗</span></a><small>『AI를 이용한 사회과학 연구』 1장 예제 저장소</small></li>
-          <li><a href="https://github.com/woochangkang/reproducibility-practice">reproducibility-practice <span aria-hidden="true">↗</span></a><small>『AI를 이용한 사회과학 연구』 1.5.3 실습 저장소</small></li>
-          <li><a href="https://github.com/woochangkang/research-practices">research-practices <span aria-hidden="true">↗</span></a><small>프로젝트 무관 연구 관행 레퍼런스 (research practices + 3층 지식 시스템)</small></li>
-          <li><a href="https://github.com/woochangkang/survey-item-bank">survey-item-bank <span aria-hidden="true">↗</span></a></li>
-        </ul>
-        <p class="hub-meta">GitHub 비공개 저장소 7개</p>
-      </article>
-      <article class="hub-card">
-        <p class="hub-kind">GRANTS &amp; REPORTS <span class="hub-badge hub-restricted">소유자 로그인 필요</span></p>
-        <h3>과제·보고서</h3>
-        <ul class="hub-list">
-          <li><a href="https://github.com/woochangkang/nrf-research-atlas">nrf-research-atlas <span aria-hidden="true">↗</span></a><small>NRF 인문사회사업 2027 공동지원 준비용 내부 대시보드 (고려대 정외과)</small></li>
-        </ul>
-        <p class="hub-meta">GitHub 비공개 저장소 1개</p>
-      </article>
-    </div>
-  </section>
-  <p class="hub-note">제목을 누르면 연구 사이트로, GitHub 링크를 누르면 해당 저장소로 이동합니다. 자료의 기준 시점과 이용 안내는 각 사이트에서 확인해 주세요.</p>
-</div>
-
-  </main>
-  <footer class="site-footer"><a href="https://woochangkang.github.io/">연구자 홈페이지</a><a href="https://github.com/woochangkang-research-hub/woochangkang-research-hub.github.io">허브 GitHub 저장소</a></footer>
+  <footer>
+    <p>자료의 기준 시점과 이용 안내는 각 사이트에서 확인해 주세요. 상태 줄은 GitHub에 기록된 마지막 배포 시각이며, 30일 넘게 배포가 없으면 갈색 점으로 표시합니다.</p>
+    <p><a href="https://woochangkang.github.io/">연구자 홈페이지</a><a href="https://github.com/woochangkang-research-hub/woochangkang-research-hub.github.io">허브 GitHub 저장소</a></p>
+  </footer>
+</main>
+<script src="./assets/hub-tabs.js"></script>
+<script src="./assets/hub-status.js"></script>
 </body>
 </html>
