@@ -2,7 +2,7 @@
 
 Five research sites curated by Woo Chang Kang.
 
-Public site: https://woochangkang.github.io/research-hub/
+Public site: https://woochangkang-research-hub.github.io/
 
 This is a standalone static site: `index.html`, `assets/hub.css`, and `.nojekyll`. GitHub Pages publishes from the root of the `main` branch. All assets use relative paths and there are no runtime dependencies or build steps.
 
