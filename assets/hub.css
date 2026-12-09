@@ -42,6 +42,13 @@ p { margin: 0 0 .7em; }
 .research-hub a:focus-visible { outline: 3px solid var(--hub-accent); outline-offset: 4px; border-radius: 3px; }
 .research-hub a:hover { color: var(--hub-accent); }
 .research-hub .hub-note { border-top: 1px solid var(--hub-border); padding-top: 1.2em; margin-top: 2em; color: var(--hub-muted); font-size: .75em; line-height: 1.8; }
+.research-hub .hub-section-note { color: var(--hub-muted); font-size: .8em; margin: -.3em 0 1em; }
+.hub-list { list-style: none; margin: 0; padding: 0; font-size: .85em; }
+.hub-list li { border-top: 1px solid var(--hub-border); padding: .1em 0; overflow-wrap: anywhere; }
+.hub-list li:first-child { border-top: 0; }
+.research-hub .hub-list a { display: inline-flex; align-items: center; gap: .4em; min-height: 40px; color: inherit; }
+.research-hub .hub-list a span { color: var(--hub-accent); }
+.hub-list small { display: block; color: var(--hub-muted); font-size: .88em; line-height: 1.6; padding-bottom: .5em; }
 [data-theme="dark"] .research-hub { --hub-border: #354054; --hub-muted: #aeb8c8; --hub-surface: #161922; --hub-accent: #22d3ee; }
 [data-theme="dark"] .research-hub .hub-restricted { color: #f3ce98; background: #30271d; border-color: #65503a; }
 @media (max-width: 640px) { .hub-grid { grid-template-columns: 1fr; } .hub-card { padding: 1em; } .hub-jump { gap: .4em; } }

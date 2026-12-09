@@ -1,6 +1,6 @@
 # Research Hub
 
-Five research sites curated by Woo Chang Kang.
+Research sites, US research sites, Claude artifact workspaces and private research repositories curated by Woo Chang Kang. Workspace and repository links open only when signed in to the owner account.
 
 Public site: https://woochangkang-research-hub.github.io/
 
