@@ -55,3 +55,30 @@
   // 해시로 열었을 때 패널이 아니라 머리글부터 보이게 한다.
   if (location.hash) window.scrollTo(0, 0);
 })();
+
+// 묶음 필터 칩. data-group이 붙은 카드 격자 위에 전체와 묶음별 칩을 만든다. JS가 없으면 칩 없이 모든 카드가 보인다.
+(function () {
+  [].slice.call(document.querySelectorAll('.grid.items')).forEach(function (grid) {
+    var cards = [].slice.call(grid.querySelectorAll('[data-group]'));
+    var groups = [];
+    cards.forEach(function (c) { if (groups.indexOf(c.dataset.group) < 0) groups.push(c.dataset.group); });
+    var bar = document.createElement('div');
+    bar.className = 'filters';
+    bar.setAttribute('role', 'group');
+    bar.setAttribute('aria-label', '묶음 필터');
+    var buttons = [null].concat(groups).map(function (g) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      var n = g ? cards.filter(function (c) { return c.dataset.group === g; }).length : cards.length;
+      b.innerHTML = (g || '전체') + ' <span class="n">' + n + '</span>';
+      b.setAttribute('aria-pressed', g ? 'false' : 'true');
+      b.addEventListener('click', function () {
+        buttons.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        cards.forEach(function (c) { c.hidden = !!g && c.dataset.group !== g; });
+      });
+      bar.appendChild(b);
+      return b;
+    });
+    grid.parentNode.insertBefore(bar, grid);
+  });
+})();
