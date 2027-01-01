@@ -2,8 +2,8 @@
 (function () {
   var tabs = [].slice.call(document.querySelectorAll('[data-tab]'));
   var panels = tabs.map(function (t) { return document.getElementById(t.hash.slice(1)); });
-  // 예전 절 앵커(#data 등)는 공개 사이트 탭으로 연다.
-  var OLD = { data: 'public', research: 'public', practice: 'public', us: 'public' };
+  // 예전 절 앵커(#data 등)는 공개 사이트 탭으로, #workspace는 연구 탭으로 연다.
+  var OLD = { data: 'public', practice: 'public', us: 'public', workspace: 'research' };
 
   tabs[0].parentNode.setAttribute('role', 'tablist');
   tabs.forEach(function (t, i) {

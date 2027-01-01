@@ -41,6 +41,7 @@ header p { font-size: .85rem; color: var(--muted); margin: 0; word-break: keep-a
 section { margin-bottom: 22px; scroll-margin-top: 12px; }
 h2 { font-size: 1rem; letter-spacing: .02em; color: var(--heading); margin: 0 0 9px; padding-left: 4px; }
 .js .panel h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.panel h3 { font-size: .9rem; color: var(--heading); margin: 18px 0 9px; padding-left: 4px; }
 .panel-note { font-size: .8rem; color: var(--muted); margin: 0 0 10px; padding-left: 4px; }
 
 /* Public site cards (div.cardwrap > a.card + span.links > a.repo). */
@@ -92,6 +93,7 @@ footer a { display: inline-flex; align-items: center; min-height: 44px; margin-r
   h1 { font-size: 1.5rem; }
   a.card { flex-direction: column; gap: 6px; padding: 10px; }
   .description { display: none; }
+  .entry .description { display: block; }
   .title { font-size: .86rem; }
   .badge { display: block; width: fit-content; margin-left: 0; }
   .status { font-size: .66rem; }
